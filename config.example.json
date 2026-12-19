@@ -1,0 +1,59 @@
+{
+  "rotation": 0,
+  "top_safe_margin": 70,
+  "brightness": 100,
+  "jpeg_quality": 94,
+  "refresh_interval_sec": 0.25,
+  "netmap_url": "",
+  "demo_netmap": true,
+  "vram_tag": "VRAM",
+  "ram_tag": "RAM",
+  "lanes": [
+    {
+      "key": "route_a",
+      "label": "通道A",
+      "color": [
+        102,
+        200,
+        255
+      ]
+    },
+    {
+      "key": "route_b",
+      "label": "通道B",
+      "color": [
+        255,
+        181,
+        71
+      ]
+    },
+    {
+      "key": "direct",
+      "label": "直连",
+      "color": [
+        110,
+        231,
+        160
+      ]
+    }
+  ],
+  "node_rules": [
+    {
+      "pattern": "^NODE-US",
+      "name": "US-West",
+      "sub": "Tunnel · Primary"
+    },
+    {
+      "pattern": "^NODE-SG",
+      "name": "SG-Edge",
+      "sub": "Tunnel · Backup"
+    },
+    {
+      "pattern": "^DIRECT$",
+      "name": "ISP Direct",
+      "sub": "Local · WAN"
+    }
+  ],
+  "mask_network": false,
+  "font_path": ""
+}
